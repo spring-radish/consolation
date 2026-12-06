@@ -68,6 +68,17 @@ A new knowledge of reality.
       li + li {
         margin-top: .5lh;
       }
+      li:target b {
+        animation: 3s .5s highlight ease-out forwards;
+      }
+      b {
+        padding: .1em .2em;
+      }
+      @keyframes highlight {
+        from { background: transparent }
+        30% { background: #69e9 }
+        to { background: #69e3 }
+      }
     </style>
   </head>
   <body>

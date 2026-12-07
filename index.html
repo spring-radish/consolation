@@ -59,11 +59,18 @@ A new knowledge of reality.
         justify-content: space-between;
         align-items: center;
         gap: 0 1rem;
+
+        > * {
+          margin: 0;
+        }
       }
       h1, h2, h3, h4, h5, h6 {
         font-size: 1rem;
         font-weight: normal;
         font-variant-caps: small-caps;
+      }
+      :not(header, footer) > :is(h1, h2, h3, h4, h5, h6, p) {
+        margin-block: 1rem;
       }
       hr {
         border-style: dotted;

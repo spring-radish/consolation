@@ -39,10 +39,16 @@ A new knowledge of reality.
         flex-wrap: wrap;
         justify-content: space-around;
         line-height: 1.2;
-        margin-inline: 1rem;
+        margin: 1rem;
+        background: var(--white);
+        color: var(--black);
+
+        --white: light-dark(white, black);
+        --black: light-dark(black, white);
       }
       body > div {
         flex: 0 1 max-content;
+        max-width: 100%;
       }
       body > :not(div) {
         flex: 0 0 100%;

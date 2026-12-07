@@ -79,6 +79,52 @@ A new knowledge of reality.
       b {
         padding: .1em .2em;
       }
+      article {
+        position: fixed;
+        z-index: 1;
+
+        left: min(5rem, 10vw);
+        top: 4lh;
+        bottom: 0;
+        right: 0;
+        overflow-y: scroll;
+        --padding: clamp(0.5rem, 10vw - 2rem, 2rem);
+        padding: calc(var(--padding) / 2) var(--padding);
+
+        background: var(--white);
+        border: 1rem solid #86A4C0;
+        box-shadow: 0 0 10rem color-mix(var(--black), transparent);
+        text-align: left;
+
+        pointer-events: none;
+        opacity: 0;
+        transition: 1s opacity ease;
+
+        p {
+          max-width: 60ch;
+          text-wrap: pretty;
+        }
+
+        ~ a {
+          position: fixed;
+          inset: 0;
+          background: #fff9;
+
+          pointer-events: none;
+          opacity: 0;
+          transition: 1s opacity ease;
+          color: transparent;
+        }
+      }
+      article:target {
+        pointer-events: all;
+        opacity: 1;
+
+        ~ a {
+          pointer-events: all;
+          opacity: 1;
+        }
+      }
       @keyframes highlight {
         from { background: transparent }
         30% { background: #69e9 }
